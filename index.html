@@ -1,0 +1,218 @@
+<!-- Este pedazo de código define la estructura básica del documento, el idioma y los metadatos necesarios para que se vea bien en cualquier dispositivo. -->
+ <!DOCTYPE html> <!-- Declaración del tipo de documento HTML5 -->
+<html lang="es"> <!-- Inicio del documento con idioma español -->
+<head> <!-- Inicio de la sección de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación de caracteres para tildes y ñ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configuración para dispositivos móviles -->
+    <title>EduMetrics</title> <!-- Título de la página en la pestaña -->
+
+    <!-- Este pedazo de código importa las fuentes visuales (Orbitron y Montserrat) y los iconos de Font Awesome desde servidores externos. -->
+    <!-- Importa fuentes modernas desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Orbitron:wght@500;800&display=swap" rel="stylesheet">
+    <!-- Importa iconos sociales y de interfaz desde Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Este pedazo de código conecta el archivo HTML con tu hoja de estilos CSS para aplicar el diseño. -->
+    <link rel="stylesheet" href="style.css"> <!-- Vincula el archivo de estilos CSS personalizado -->
+</head> <!-- Cierre de la cabecera -->
+<body> <!-- Inicio del cuerpo visible de la página -->
+    <!-- Este pedazo de código crea el contenedor para las manchas de colores animadas que se ven en el fondo. -->
+    <div class="blob-bg"></div> <!-- Capa de fondo animada con gradientes -->
+
+    <!-- Este pedazo de código construye la barra de navegación superior, incluyendo el logo, los enlaces de las secciones y el botón de cambio de tema. -->
+    <!-- Barra de navegación con efecto de desenfoque de cristal -->
+    <!-- Barra de navegación corregida -->
+    <nav class="navbar glass">
+        <div class="logo">
+            <i class="fas fa-microchip"></i> <span>EduMetrics</span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#problema">El Problema</a></li>
+            <li><a href="#solucion">La Solución</a></li>
+            <li><a href="#caracteristicas">Arquitectura</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+
+        <!-- Los botones de acción ahora están agrupados correctamente aquí -->
+        <div class="nav-actions">
+            <button id="login-trigger" class="btn-oval">Iniciar Sesión</button>
+            <button id="theme-toggle" class="btn-icon"><i class="fas fa-moon"></i></button>
+        </div>
+
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Boton de iniciar sesion -->
+    <div class="nav-actions">
+        <button id="login-trigger" class="btn-oval">Iniciar Sesión</button>
+        <button id="theme-toggle" class="btn-icon"><i class="fas fa-moon"></i></button>
+    </div>
+
+    <!-- Este pedazo de código envuelve todo el contenido principal en un contenedor que controla el ancho máximo en la pantalla. -->
+    <div class="container">
+        <main>
+            <!-- Este pedazo de código define la sección de bienvenida, mostrando el logo grande, el título con efecto y el botón de llamada a la acción. -->
+            <section id="inicio" class="hero-section scroll-reveal">
+                <img src="IMAGEN/logo.png" alt="EduMetrics Logo" class="hero-logo-large">
+                <div class="hero-content">
+                    <h1 class="glitch">EduMetrics</h1>
+                    <p class="tagline">Inteligencia de Datos para el Éxito Académico</p>
+                    <p class="description">
+                        Potenciamos la toma de decisiones institucionales mediante el análisis profundo de hábitos de estudio.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contacto" class="btn-primary">Solicitar Demo</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Este pedazo de código presenta la sección del "Problema", explicando los desafíos que EduMetrics busca resolver. -->
+            <section id="problema" class="section scroll-reveal">
+                <h2><i class="fas fa-exclamation-triangle"></i> El Desafío Actual</h2>
+                <div class="card glass">
+                    <p>Las instituciones enfrentan una preocupante falta de datos sobre el comportamiento real de los estudiantes. El bajo rendimiento y la deserción son a menudo invisibles hasta que es demasiado tarde. Sin analítica, la toma de decisiones es reactiva, no predictiva.</p>
+                </div>
+            </section>
+
+            <!-- Este pedazo de código presenta la sección de la "Solución", detallando cómo el sistema transforma los datos en éxito académico. -->
+            <section id="solucion" class="section scroll-reveal">
+                <h2><i class="fas fa-check-circle"></i> EduMetrics: La Respuesta</h2>
+                <div class="card glass accent-border">
+                    <p>EduMetrics es un ecosistema digital que transforma variables de estudio en indicadores de rendimiento. Nuestra solución utiliza modelos estadísticos avanzados para optimizar el tiempo de estudio y garantizar el éxito académico mediante evidencia científica.</p>
+                </div>
+            </section>
+
+            <!-- Este pedazo de código crea la cuadrícula de características técnicas, usando iconos y tarjetas para explicar la arquitectura. -->
+            <section id="caracteristicas" class="section scroll-reveal">
+                <h2><i class="fas fa-layer-group"></i> Arquitectura del Sistema</h2>
+                <div class="features-grid">
+                    <div class="feat-card glass">
+                        <i class="fas fa-brain"></i>
+                        <h3>Análisis Predictivo</h3>
+                        <p>Modelos que anticipan riesgos académicos antes de los exámenes finales.</p>
+                    </div>
+                    <div class="feat-card glass">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Tiempo Real</h3>
+                        <p>Visualización instantánea de la carga cognitiva y horas de estudio efectivas.</p>
+                    </div>
+                    <div class="feat-card glass">
+                        <i class="fas fa-database"></i>
+                        <h3>Escalabilidad</h3>
+                        <p>Arquitectura de Base de Datos robusta lista para miles de usuarios.</p>
+                    </div>
+                    <div class="feat-card glass">
+                        <i class="fas fa-bell"></i>
+                        <h3>Alertas Tempranas</h3>
+                        <p>Notificaciones automáticas para intervención pedagógica oportuna.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Este pedazo de código muestra una lista de beneficios directos del proyecto para directivos y estudiantes. -->
+            <section id="beneficios" class="section scroll-reveal">
+                <h2><i class="fas fa-chart-line"></i> Impacto Directo</h2>
+                <div class="benefits-container">
+                    <div class="benefit-item glass"><i class="fas fa-university"></i> Toma de decisiones basada en datos para directivos.</div>
+                    <div class="benefit-item glass"><i class="fas fa-user-graduate"></i> Optimización radical del tiempo de aprendizaje.</div>
+                    <div class="benefit-item glass"><i class="fas fa-trophy"></i> Aumento significativo en la tasa de egresados.</div>
+                </div>
+            </section>
+
+            <!-- Este pedazo de código organiza la sección final de contacto, dividiéndola en un formulario de consulta y las tarjetas de los desarrolladores. -->
+            <section id="contacto" class="section scroll-reveal">
+                <h2><i class="fas fa-users"></i> Equipo de Desarrollo</h2>
+                <div class="contact-grid">
+                    <form class="contact-form glass">
+                        <input type="text" placeholder="Nombre completo" required>
+                        <input type="email" placeholder="Correo institucional" required>
+                        <textarea placeholder="Consulta sobre implementación" rows="4"></textarea>
+                        <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                    </form>
+                    <div class="team-container">
+                        <div class="investigator-card glass">
+                            <img src="IMAGEN/sonia_foto.jpg" alt="Sonia Figueredo" class="profile-pic-large">
+                            <h3>Sonia Figueredo</h3>
+                            <p class="role">Investigadora Principal & Developer</p>
+                            <p class="bio">Estudiante de Ingeniería apasionada por la tecnología y la educación.</p>
+                        </div>
+                        <div class="investigator-card glass">
+                            <img src="IMAGEN/foto_marcelo.jpg" alt="Marcelo Chavez" class="profile-pic-large">
+                            <h3>Marcelo Chavez</h3>
+                            <p class="role">Co-Investigador & Backend Dev</p>
+                            <p class="bio">Especialista en arquitectura de datos y optimización de sistemas.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Este pedazo de código define el pie de página con los créditos legales y de autoría. -->
+        <footer class="main-footer">
+            <p>© 2026 EduMetrics | Tesis de Grado - Sonia Figueredo & Marcelo Chavez</p>
+        </footer>
+    </div>
+    
+<div id="auth-modal" class="modal-overlay">
+    <div class="modal-content glass">
+        <span class="close-modal">&times;</span>
+        
+        <div class="auth-tabs">
+            <button class="tab-btn active" data-form="login-form">Ingresar</button>
+            <button class="tab-btn" data-form="register-form">Registrarse</button>
+        </div>
+
+        <!-- Formulario de LOGIN -->
+        <form id="login-form" class="auth-form active-form" action="login.php" method="POST">
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" name="email" placeholder="Correo institucional" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" name="contrasena" placeholder="Contraseña" required>
+            </div>
+            <button type="submit" class="btn-primary">Entrar al Sistema</button>
+        </form>
+
+        <!-- Formulario de REGISTRO -->
+        <form id="register-form" class="auth-form" action="registro.php" method="POST" style="display:none;">
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" name="nombre" placeholder="Nombre completo" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" name="email" placeholder="Correo institucional" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" name="contrasena" placeholder="Crea una contraseña" required>
+            </div>
+            <div class="form-row">
+                <div class="input-group">
+                    <input type="number" name="edad" placeholder="Edad">
+                </div>
+                <div class="input-group">
+                    <input type="text" name="carrera" placeholder="Carrera">
+                </div>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-user-tag"></i>
+                <select name="id_rol" required>
+                    <option value="" disabled selected>Selecciona tu Rol</option>
+                    <?php echo $roles_html; ?> <!-- Aquí se cargan los roles de la BD -->
+                </select>
+            </div>
+            <button type="submit" class="btn-primary">Finalizar Registro</button>
+        </form>
+    </div>
+</div>
+
+    <!-- Este pedazo de código carga el archivo de JavaScript para darle interactividad a la página. -->
+    <script src="script.js"></script>
+</body>
+</html>
